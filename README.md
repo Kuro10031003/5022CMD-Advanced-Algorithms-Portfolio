@@ -4,8 +4,8 @@ This repository contains the Python source code for all three programming questi
 
 ## Student Information
 
-- **Name:** [Replace with your name]
-- **Student ID:** [Replace with your student ID]
+- **Name:** Damion Sim Jian Liang
+- **Student ID:** P23015272
 - **Module:** 5022CMD Advanced Algorithms
 - **Assignment:** Portfolio
 - **Due date:** 28 June 2026
